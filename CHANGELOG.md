@@ -5,6 +5,55 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+## [0.6.0] - 2026-12-15
+
+### Added
+
+- `TRADEMARKS.md`: the CoachSteff brand is reserved, code and docs stay MIT, no third-party code is bundled (B-001).
+- `CONTRIBUTING.md` and a notice under the README title: an educational example, copy and adapt freely, no issues or
+  pull requests (B-001).
+
+### Changed
+
+- README top: link to coachsteff.live and badges for release, licence, brand, purpose and contributions (B-001).
+- `LICENSE` names Steff Vanhaverbeke as copyright holder; the MIT terms are unchanged (B-001).
+- `package.json`: author is Steff Vanhaverbeke, the issues link is gone, version 0.6.0 (B-001).
+- GitHub issues and projects are switched off (B-001).
+
+### Removed
+
+- The deployment and handover briefings (`DEPLOY-BRIEFING.md`, `HANDOVER-BRIEFING.md`), which held server names, IP
+  addresses and a home path from a private deployment, and the GitHub release checklist (B-001).
+- The issue and pull request templates, since contributions are not accepted (B-001).
+
+### Fixed
+
+- Translating a long page no longer truncates it or wraps it in a code fence. This landed after v0.5.0 and before the
+  backlog existed, so it has no item.
+
+## [0.5.0] - 2026-05-11
+
+Chat redesign, admin gating, markdown form and logo blocks, chat correctness. Tagged without a changelog entry; this
+one summarises the tag message.
+
+### Added
+
+- A `/chat` route and a home-only hero conversation bar that sends the visitor to the chat.
+- Markdown content can embed partnership logos and submission forms through fenced blocks.
+- The chat header title suffix is configurable.
+
+### Changed
+
+- The admin toolbar and the header theme switcher show only for the primary user.
+
+### Fixed
+
+- The chat title no longer doubles "AI" when the site name already ends in it.
+- Enter in the chat is IME-safe and no longer loops.
+- Inline markdown links render as anchors instead of being pulled into a call-to-action list.
+
 ## [0.4.0] - 2026-04-17
 
 A security and correctness release. Every issue surfaced by the April codebase audit has been addressed, covering authentication, request handling, content safety, accessibility, and developer ergonomics. One breaking change: `JWT_SECRET` is now required in all environments.
@@ -442,3 +491,11 @@ A security and correctness release. Every issue surfaced by the April codebase a
 ---
 
 **Note**: This is an alpha release. APIs and configuration may change in future versions.
+
+[Unreleased]: https://github.com/CoachSteff/supersite/compare/v0.6.0...HEAD
+[0.6.0]: https://github.com/CoachSteff/supersite/compare/v0.5.0...v0.6.0
+[0.5.0]: https://github.com/CoachSteff/supersite/compare/v0.4.0...v0.5.0
+[0.4.0]: https://github.com/CoachSteff/supersite/compare/v0.2.0...v0.4.0
+[0.2.0]: https://github.com/CoachSteff/supersite/releases/tag/v0.2.0
+[0.1.0-alpha.2]: https://github.com/CoachSteff/supersite/releases/tag/v0.1.0-alpha.2
+[0.1.0-alpha.1]: https://github.com/CoachSteff/supersite/releases/tag/v0.1.0-alpha.1
