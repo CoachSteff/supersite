@@ -369,7 +369,7 @@ If you encounter issues during upgrade:
 
 1. Check [CONFIGURATION.md](./CONFIGURATION.md) for configuration reference
 2. Review [CHANGELOG.md](../CHANGELOG.md) for complete list of changes
-3. Open an issue on [GitHub](https://github.com/coachsteff/supersite/issues)
+3. Read the source: it is a template, and the code is the reference
 
 ## Summary
 

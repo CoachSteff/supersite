@@ -346,7 +346,7 @@ Modify `styles/CookieConsent.module.css` to customize:
 
 ## Support
 
-For questions or issues:
+For questions:
 - Check component source: `components/CookiePreferencesForm.tsx`
 - Review API logic: `lib/cookie-preferences.ts`
 - Test endpoints: `app/api/cookie-preferences/route.ts`

@@ -1,11 +1,23 @@
-# SuperSite
+<h1 align="center">SuperSite</h1>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Node.js Version](https://img.shields.io/badge/node-%3E%3D18-brightgreen)](https://nodejs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.3-blue)](https://www.typescriptlang.org/)
-[![Next.js](https://img.shields.io/badge/Next.js-14.2-black)](https://nextjs.org/)
+<p align="center">
+  A universal, AI-powered website template built with Next.js. By Steff Vanhaverbeke, <a href="https://coachsteff.live">CoachSteff.live</a>.
+</p>
 
-> **Version 0.4.0** — Security & correctness release. See [CHANGELOG.md](./CHANGELOG.md) and [UPGRADING.md](./docs/UPGRADING.md) — `JWT_SECRET` is now required.
+<p align="center">
+  <a href="https://github.com/CoachSteff/supersite/releases"><img alt="Release" src="https://img.shields.io/github/v/release/CoachSteff/supersite?label=release"></a>
+  <a href="LICENSE"><img alt="Licence: MIT" src="https://img.shields.io/github/license/CoachSteff/supersite"></a>
+  <a href="TRADEMARKS.md"><img alt="Brand: all rights reserved" src="https://img.shields.io/badge/brand-all%20rights%20reserved-393939"></a>
+  <a href="CONTRIBUTING.md"><img alt="Purpose: educational example" src="https://img.shields.io/badge/purpose-educational%20example-393939"></a>
+  <a href="CONTRIBUTING.md"><img alt="Contributions: not accepted" src="https://img.shields.io/badge/contributions-not%20accepted-393939"></a>
+  <br>
+  <img alt="Node.js 18+" src="https://img.shields.io/badge/node-%3E%3D18-brightgreen">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.3-blue">
+  <img alt="Next.js 14.2" src="https://img.shields.io/badge/Next.js-14.2-black">
+  <a href="CHANGELOG.md"><img alt="Keep a Changelog" src="https://img.shields.io/badge/changelog-keep%20a%20changelog-393939"></a>
+</p>
+
+> **An educational example, not a project to contribute to.** SuperSite is published so you can read it, copy it and adapt it under the MIT licence, without the CoachSteff brand ([TRADEMARKS.md](TRADEMARKS.md)). Please do not open issues or pull requests; they are closed without review. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 A universal, AI-powered website framework built with Next.js. Fully configuration-driven through YAML files and markdown content. Features an intelligent AI chat assistant, 23 markdown directives for rich content layouts, a hashtag-based tagging system, and comprehensive SEO/GEO infrastructure.
 
@@ -312,11 +324,11 @@ Works on Netlify, Railway, Render, or any Node.js host.
 
 ## Contributing
 
-This is a template project. Feel free to fork and customize for your needs. See [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines.
+This repository does not take contributions. Copy it and adapt it instead; see [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 ## License
 
-MIT License — feel free to use for personal or commercial projects.
+MIT License, in the name of Steff Vanhaverbeke. Feel free to use it for personal or commercial projects. The CoachSteff brand is not part of the licence, see [TRADEMARKS.md](./TRADEMARKS.md).
 
 ## Troubleshooting
 

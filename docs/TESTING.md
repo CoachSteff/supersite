@@ -387,4 +387,4 @@ When adding new features:
 
 ---
 
-**Questions or issues?** Check the main [README.md](./README.md) or open an issue.
+**Questions?** Check the main [README.md](./README.md).
