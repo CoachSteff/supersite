@@ -2,8 +2,6 @@
 
 > A universal, AI-powered website template built with Next.js
 
-**Part of the Super family:** [superskills](https://github.com/coachsteff/superskills)
-
 ---
 
 ## What is Supersite?

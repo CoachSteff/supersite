@@ -21,8 +21,6 @@
 
 A universal, AI-powered website framework built with Next.js. Fully configuration-driven through YAML files and markdown content. Features an intelligent AI chat assistant, 23 markdown directives for rich content layouts, a hashtag-based tagging system, and comprehensive SEO/GEO infrastructure.
 
-Part of the **Super** family: [superskills](https://github.com/coachsteff/superskills)
-
 [Read the Release Notes](./docs/dev/RELEASE_NOTES.md) | [Quick Start Guide](./docs/QUICKSTART.md) | [Full Documentation](./docs/CONFIGURATION.md)
 
 ## Key Features

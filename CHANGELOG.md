@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-12-15
+
+### Removed
+
+- The "Part of the Super family" link to the superskills repository, which is no longer public (B-002).
+
 ## [0.6.0] - 2026-12-15
 
 ### Added
@@ -492,7 +498,8 @@ A security and correctness release. Every issue surfaced by the April codebase a
 
 **Note**: This is an alpha release. APIs and configuration may change in future versions.
 
-[Unreleased]: https://github.com/CoachSteff/supersite/compare/v0.6.0...HEAD
+[Unreleased]: https://github.com/CoachSteff/supersite/compare/v0.6.1...HEAD
+[0.6.1]: https://github.com/CoachSteff/supersite/compare/v0.6.0...v0.6.1
 [0.6.0]: https://github.com/CoachSteff/supersite/compare/v0.5.0...v0.6.0
 [0.5.0]: https://github.com/CoachSteff/supersite/compare/v0.4.0...v0.5.0
 [0.4.0]: https://github.com/CoachSteff/supersite/compare/v0.2.0...v0.4.0

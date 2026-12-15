@@ -1,7 +1,7 @@
 ---
 title: Backlog — supersite
 project: supersite
-next_id: 2
+next_id: 3
 last_groomed: 2026-12-15
 ---
 
@@ -14,6 +14,13 @@ last_groomed: 2026-12-15
 ## Blocked
 
 ## Done
+### B-002 Remove the link to the superskills repository  `P3`
+- Added: 2026-12-15 · source: Steff made superskills private (session 261215-proud-comet)
+- Done when:
+  1. README.md and docs/SUPERSITE.md no longer link to github.com/coachsteff/superskills.
+- Done: 2026-12-15 · evidence: both "Part of the Super family" lines removed.
+- Released: v0.6.1
+
 ### B-001 Bring the repo to the public-repo standard and switch to releases  `P2`
 - Added: 2026-12-13 · source: Steff, rule R27 and the public-repo standard (session 261213-ivory-flint)
 - Done when:
